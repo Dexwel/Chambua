@@ -1,0 +1,3 @@
+contig,position,ref,alt,gene,label,source
+synthetic_contig,4200,T,G,demoGene1,FICTIONAL demonstration marker,synthetic test data
+synthetic_contig,11000,T,C,demoGene2,FICTIONAL demonstration marker,synthetic test data
